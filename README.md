@@ -1,16 +1,86 @@
-# React + Vite
+# Dev's Den 🌌
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Dev's Den** is an AI-powered, cinematic developer productivity workspace designed for students, software engineers, and tech teams. It features a sleek, futuristic SaaS-style interface combining a neon green, matte black, and white color palette with ultra-premium, GPU-optimized Framer Motion animations.
 
-Currently, two official plugins are available:
+![Dev's Den Dashboard](public/og-image.png) *(Note: Replace with actual screenshot)*
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Key Features
 
-## React Compiler
+- **Cinematic Dashboard**: A bento-grid style dashboard featuring fully interactive charts (Recharts), dynamic contribution heatmaps, and stat cards that tilt in 3D space based on mouse position.
+- **Advanced Motion Design**: Integrates bespoke spring physics and cinematic easing curves for fluid page transitions, staggered reveals, and layout shifts inspired by top-tier SaaS products (like Linear, Vercel, and ReactBits).
+- **AI Workspace**: A built-in chat interface simulating an intelligent coding assistant with markdown support, syntax-highlighted code blocks, one-click copy, and cinematic streaming effects.
+- **Drag & Drop Task Management**: A Kanban-style task board with fluid layout animations, filtering, and priority tagging.
+- **Premium Micro-Interactions**:
+  - **Custom Physics Cursor**: A glowing orb that trails the mouse and expands intelligently when hovering over interactive elements.
+  - **Aurora Backgrounds**: Dynamic, organic gradient meshes with fuzzy SVG noise overlays for an immersive, tactile aesthetic.
+  - **Spotlight Cards**: Mouse-tracking radial gradient "spotlights" that highlight card borders on hover.
+  - **Magnetic Buttons**: Call-to-action buttons that gently pull toward your cursor using spring physics.
+  - **Split Text Reveals**: Staggered, character-by-character text reveal animations with cinematic blur.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- **Frontend Framework**: React 18 + Vite
+- **Styling**: Tailwind CSS (v4) + Vanilla CSS (`index.css`) for core design tokens
+- **Animation Engine**: Framer Motion (GPU-accelerated, custom spring variants)
+- **State Management**: Zustand
+- **Routing**: React Router DOM (v6)
+- **Icons**: Lucide React
+- **Data Visualization**: Recharts
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js (v18+ recommended)
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/codemaddy17/devs-den-ai.git
+   cd devs-den-ai
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+4. Open your browser and navigate to `http://localhost:5173`.
+
+## 📁 Project Structure
+
+```text
+src/
+├── animations/        # Custom Framer Motion variants and spring configurations
+├── assets/            # Static images and icons
+├── charts/            # Recharts data visualization components
+├── components/        
+│   ├── animations/    # Complex ReactBits-style motion components (Aurora, Spotlight, etc.)
+│   ├── dashboard/     # Dashboard-specific components (StatCards, etc.)
+│   ├── layout/        # Sidebar, Topbar
+│   └── shared/        # Reusable UI (CustomCursor, MagneticButton, etc.)
+├── constants/         # Mock data and configuration variables
+├── hooks/             # Custom React hooks (e.g., useAnimatedCounter)
+├── layouts/           # MainLayout and AuthLayout routing wrappers
+├── pages/             # Core views (Dashboard, Tasks, AIWorkspace, Profile, etc.)
+├── store/             # Zustand state stores (theme, tasks, ai, sidebar, etc.)
+└── utils/             # Helper functions (e.g., tailwind class merging)
+```
+
+## 🎨 Design Philosophy
+
+Dev's Den prioritizes **Visual Excellence** and a **Dynamic UX**:
+*   **Color Palette**: True Matte Black (`#0a0a0a`), Neon Green (`#22c55e`), and Crisp White (`#ffffff`).
+*   **Typography**: Clean, modern sans-serif fonts suitable for coding environments.
+*   **Glassmorphism**: Extensive use of backdrop blurs (`backdrop-blur-xl`) paired with semi-transparent secondary backgrounds.
+*   **Motion**: Avoids generic linear transitions in favor of mass-and-stiffness-based spring physics, ensuring interactions feel weighty, satisfying, and deeply polished.
+
+## 📄 License
+
+This project is open-source and available under the MIT License.
